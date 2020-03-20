@@ -17,6 +17,13 @@ Usage
 
 ---
 
+Help
+
+- [[Migrating to AndroidX|h.Migrating to AndroidX]]
+
+
+---
+
 External Links
 
 - [ASDocs](https://distriqt.github.io/ANE-Message/asdocs)
